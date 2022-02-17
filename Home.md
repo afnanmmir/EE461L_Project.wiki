@@ -15,7 +15,8 @@ Stakeholder Needs:
 - SN3: Request available hardware resources and datasets from published sources 
 - SN4: Once approved, checkout and manage these resources 
 - SN5: Check-in the resources and get status of all hardware resources in the system 
-- SN6: Deliver PoC within schedule constraints, with support for scalability  
+- SN6: Deliver PoC within schedule constraints, with support for scalability
+***  
 Given these stakeholder needs, we have come up with system requirements:
 - All requests should be processed within 3 seconds in real time, and requests should be processed with <1% drop rate. (SN0)
 - PoC should be delivered within budget and schedule constraint, with periodic updates (SN6)
@@ -28,3 +29,8 @@ Given these stakeholder needs, we have come up with system requirements:
 - PoC should have a front end GUI to allow users to log in/sign up (SN1)
 - PoC should allow users to create new projects, or manage existing projects (i.e checking in and out resources, request access to a project, invite members to projects) (SN1)
 - PoC should have a mechanism to check whether a check in/out request is valid (SN4)
+***
+**Collaboration tools**: As far as collaboration tools, we will be using Discord to hold meetings and communicate with one another. We will use GitHub to collaborate on our codebase and keep track of the progress from each person.  
+**Tools to use**: We will be using React.js (Frontend), Python Flask (Backend), MongoDB (Database), Heroku (Cloud Deployment), and Pytest (Testing)  
+**Sprint Timing**: Our sprints will be 1 week long, with weekly meetings every Monday to talk about progress we were able to make the past week, and plan out the work that we need to make the next coming weeks.   
+**Implementation Approach**: We will be using the agile and scrum approach for our implementation. We will have 2 group members working on features dealing with the frontend of the product, and two to three members working on the features dealing with the backend of the product. One member will be in charge of features dealing with the database and cloud deployment. A member should also be in charge of the integration of frontend work items and backend work items to put together a feature.
