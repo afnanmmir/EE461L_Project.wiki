@@ -1,5 +1,5 @@
 Welcome to the EE461L_Project wiki!
-Project Members:
+Project Members:  
 Erick Cortez (eic366),
 Jaxon Coward (jsc3536),
 Anthony Lam (akl2388),
