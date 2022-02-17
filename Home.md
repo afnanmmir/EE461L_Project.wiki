@@ -18,17 +18,17 @@ Stakeholder Needs:
 - SN6: Deliver PoC within schedule constraints, with support for scalability
 ***  
 Given these stakeholder needs, we have come up with system requirements:
-- All requests should be processed within 3 seconds in real time, and requests should be processed with <1% drop rate. (SN0)
-- PoC should be delivered within budget and schedule constraint, with periodic updates (SN6)
-- PoC should allow users to create an account with a username and password (SN1)
-- PoC should encrypt user-id and password (SN1)
-- PoC should have a mechanism to allow users to check in and out hardware resources. (SN3,4,5)
-- PoC should have a database to store all information about hardware resources, projects, and user information that should be updatable and static (should not lose all data after app is closed) (SN2, SN1, SN5)
-- PoC should have a front end GUI that allows users to see status of hardware sets, and projects (SN2, SN5)
-- PoC should have a page to provide links to datasets for users to download (SN3)
-- PoC should have a front end GUI to allow users to log in/sign up (SN1)
-- PoC should allow users to create new projects, or manage existing projects (i.e checking in and out resources, request access to a project, invite members to projects) (SN1)
-- PoC should have a mechanism to check whether a check in/out request is valid (SN4)
+* All requests should be processed within 3 seconds in real time, and requests should be processed with <1% drop rate. (SN0)
+* PoC should be delivered within budget and schedule constraint, with periodic updates (SN6)
+* PoC should allow users to create an account with a username and password (SN1)
+* PoC should encrypt user-id and password (SN1)
+* PoC should have a mechanism to allow users to check in and out hardware resources. (SN3,4,5)
+* PoC should have a database to store all information about hardware resources, projects, and user information that should be updatable and static (should not lose all data after app is closed) (SN2, SN1, SN5)
+* PoC should have a front end GUI that allows users to see status of hardware sets, and projects (SN2, SN5)
+* PoC should have a page to provide links to datasets for users to download (SN3)
+* PoC should have a front end GUI to allow users to log in/sign up (SN1)
+* PoC should allow users to create new projects, or manage existing projects (i.e checking in and out resources, request access to a project, invite members to projects) (SN1)
+* PoC should have a mechanism to check whether a check in/out request is valid (SN4)
 ***
 **Collaboration tools**: As far as collaboration tools, we will be using Discord to hold meetings and communicate with one another. We will use GitHub to collaborate on our codebase and keep track of the progress from each person.  
 **Tools to use**: We will be using React.js (Frontend), Python Flask (Backend), MongoDB (Database), Heroku (Cloud Deployment), and Pytest (Testing)  
